@@ -1,0 +1,30 @@
+# Native build output
+build/
+exe/
+release/
+tools/
+
+# Binaries / archives
+*.exe
+*.dll
+*.lib
+*.a
+*.obj
+*.pdb
+*.7z
+*.zip
+
+# Media / test files
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.wav
+*.pcm
+*.srt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
